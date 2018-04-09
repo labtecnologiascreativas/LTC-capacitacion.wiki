@@ -1,0 +1,7 @@
+_Bienvenidos a la wiki del Laboratorio de Tecnologías Creativas!_
+
+Aquí encontrarás información para poder realizar las actividades propuestas en el [Laboratorio de Tecnologías Creativas](ltc.camba.coop):
+
+- Wiki
+- Repositorio de archivos
+
