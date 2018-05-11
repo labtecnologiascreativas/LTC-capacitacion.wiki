@@ -4,4 +4,5 @@ Aquí encontrarás información para poder realizar las actividades propuestas e
 
 - [[Glosario]]
 - [Repositorio de archivos](https://github.com/labtecnologiascreativas/LTC-capacitacion/tree/master/actividades)
+- [Repositorio de Proyectos](Repositorio-de-Proyectos)
 
