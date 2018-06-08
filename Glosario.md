@@ -1,4 +1,4 @@
-# Software y Hardware Libres
+# Software y Hardware 
 Llamamos software al soporte lógico de un sistema informático, es decir, los programas que lo componen. En pocas palabras, son aplicaciones o programas que funcionan solo en una computadora.
 
 Los componentes lógicos incluyen, entre muchos otros, las aplicaciones informáticas, tales como el procesador de texto, que permite al usuario realizar todas las tareas concernientes a la edición de textos; el llamado software de sistema, tal como el sistema operativo, que básicamente permite al resto de los programas funcionar adecuadamente, facilitando también la interacción entre los componentes físicos y el resto de las aplicaciones, y proporcionando una interfaz con el usuario.
